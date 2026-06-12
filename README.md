@@ -1,0 +1,2 @@
+# omnidev
+omnidev for cursor
